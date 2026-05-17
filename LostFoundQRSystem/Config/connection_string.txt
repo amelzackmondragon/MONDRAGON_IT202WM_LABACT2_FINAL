@@ -1,0 +1,13 @@
+# MySQL Connection String
+# Edit this to match your local MySQL setup
+
+server=localhost;database=lostfounddb;uid=root;pwd=;
+
+# FIELDS:
+#   server   = your MySQL host (usually localhost)
+#   database = lostfounddb
+#   uid      = your MySQL username (default: root)
+#   pwd      = your MySQL password (leave blank if none)
+
+# To update in the app:
+# Open Form1.cs → change the connectionString variable at the top
